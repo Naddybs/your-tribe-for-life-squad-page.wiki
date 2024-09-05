@@ -14,6 +14,7 @@ _- Hoe kan ik ervoor zorgen om niet in de knoop te raken met mijn planning en ti
 
 ## `3 september`
 - Schetsen gemaakt, ideeën gegenereerd. [Figma design 1](https://www.figma.com/design/SrDWu1qaB7pH5pXAD5ziMw/squadpage?node-id=0-1&node-type=CANVAS&t=T0BvWuXzWrccoRDC-0)
+- interactieve tutorial gevolgd, svelte(kit)
 
 ## `4 september`
 - Introductie svelte, uitleg bijgewoond: wat heb ik geleerd , link door naar mijn notities : 
