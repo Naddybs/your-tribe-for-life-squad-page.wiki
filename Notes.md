@@ -73,11 +73,5 @@ voorbeeld:
 
 ***
 
-## Svelte tutorials: Nested components
-
-Kleinere herbruikbare componenten maken, en deze in andere componenten gebruiken.
-
-
-
 
 
