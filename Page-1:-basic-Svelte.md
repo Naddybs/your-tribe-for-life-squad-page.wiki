@@ -73,5 +73,51 @@ voorbeeld:
 
 ***
 
+# Nested components
+
+### Wat zijn nested components?
+In Svelte kun je een component maken die je binnen een andere component gebruikt. Dit helpt je om code overzchtelijk te houden door verschillende delen op te splitsen. Het betekent gewoon dat je één onderdeel(component) binnen een ander onderdeel plaatst.
+
+Stap 1: een component maken
+Eerst maak je een component die een boodschap toont, Bijvoorbeeld Child.svelte
+
+```Svelte
+<script>
+export let name;
+</script>
+
+<p> hello, {name}!</p>
+```
+- In de script tag gebruik ik export let name. Dit betekent dat ik de variabele name kan doorgeven vanuit een ander component.
+- Binnen de p gebruik ik {name} om de waarde van name op het scherm te laten zien. Dit zal dan de naam tonen die je doorgeeft.
+
+Stap 2: Deze component gebruiken in een ander component
+Nu wil ik de child.svelte component gebruiken in een ander component, bijvoorbeeld Parent.svelte.
+
+```Svelte
+<script>
+import Child from './Child.svelte';
+let personName = 'Nadira';
+</script>
+
+<Child name={personName} />
+```
+- Ik importeer hier de Child.svelte component in de Parent.svelte component met import Child from './Child.svelte'.
+- Ik maak een variabele personName en stel deze in op Nadira.
+- Ik gebruik vervolgens de child component in de HTML van Parent.svelte en geef de personName variabele door aan de name prop van Child. Dit betekent dat Nadira wordt weergegeven in de Child component.
+
+Als je dit uitvoert zal de pagna Hello, Nadira! tonen
+
+Waarom is dit handig?
+1. Herbruikbaarheid: je kunt de child component overal in je app gebruiken waar je een begroeting wil laten zien
+2. Structuur: Door componenten van je app op te splitsen blijft je code overzichtelijk
+3. Makkelijk aanpassen: Als je iets wil veranderen in de begroeting, kun je gewoon de Child.svelte component aanpassen in plaats van overal in de code iets te wijzigen.
+
+
+***
+
+
+
+
 
 
